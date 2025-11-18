@@ -9,8 +9,10 @@
   ],
   "scripts": {
     "pre-commit": "lint-staged",
+    "lint:frontend": "cd backend && npm run lint:fix && npm run format",
+    "lint:backend": "cd frontend && npm run lint:fix && npm run format",
     "test": "echo \"Error: no test specified\" && exit 1",
-    "prepare": "husky install"
+    "prepare": "husky"
   },
   "repository": {
     "type": "git",
@@ -25,7 +27,9 @@
   },
   "homepage": "https://github.com/rajkumar0rk/shop-ecommerce#readme",
   "devDependencies": {
+    "eslint": "^9.39.1",
     "husky": "^9.1.6",
-    "lint-staged": "^15.2.10"
+    "lint-staged": "^15.2.10",
+    "prettier": "^3.6.2"
   }
 }

@@ -1,16 +1,16 @@
-{
-  "backend/**/*.{js,ts,tsx}": [
-    "npx --no-install --prefix backend prettier --write",
-    "npx --no-install --prefix backend eslint --fix"
+{    
+  "backend/**/*.{js,ts,tsx}": [     
+     "prettier --write --config ./backend/.prettierrc",
+    "eslint --fix --config ./backend/eslint.config.js"
   ],
   "backend/**/*.{html,css,ejs,json}": [
-    "npx --no-install --prefix backend prettier --write"
+    "prettier --write --config ./backend/.prettierrc"
   ],
-  "frontend/**/*.{js,ts,tsx}": [
-    "npx --no-install --prefix frontend prettier --write",
-    "npx --no-install --prefix frontend eslint --fix"
+   "frontend/**/*.{js,ts,tsx}": [     
+     "prettier --write --config ./frontend/.prettierrc",
+    "eslint --fix --config ./frontend/eslint.config.js"
   ],
   "frontend/**/*.{html,css,ejs,json}": [
-    "npx --no-install --prefix frontend prettier --write"
+    "prettier --write --config ./frontend/.prettierrc"
   ]
 }

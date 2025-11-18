@@ -2,7 +2,8 @@ import express from "express";
 
 const app = express();
 const port = process.env.PORT ?? "9001";
-console.log("process.env.PORT", process.env.PORT)
+
+console.log("process.env.PORT", process.env.PORT);
 app.get("/", (req, res) => {
   res.send("Hello World");
   console.log("Response sent");
