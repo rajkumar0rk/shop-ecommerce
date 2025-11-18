@@ -1,6 +1,16 @@
 {
-  "server/**/*.{js,ts,tsx}": ["prettier --write", "eslint --fix"],
-  "server/**/*.{html,css,ejs,json}": ["prettier --write"],
-  "client/**/*.{js,ts,tsx}": ["prettier --write", "eslint --fix"],
-  "client/**/*.{html,css,ejs,json}": ["prettier --write"]
+  "backend/**/*.{js,ts,tsx}": [
+    "npx --no-install --prefix backend prettier --write",
+    "npx --no-install --prefix backend eslint --fix"
+  ],
+  "backend/**/*.{html,css,ejs,json}": [
+    "npx --no-install --prefix backend prettier --write"
+  ],
+  "frontend/**/*.{js,ts,tsx}": [
+    "npx --no-install --prefix frontend prettier --write",
+    "npx --no-install --prefix frontend eslint --fix"
+  ],
+  "frontend/**/*.{html,css,ejs,json}": [
+    "npx --no-install --prefix frontend prettier --write"
+  ]
 }

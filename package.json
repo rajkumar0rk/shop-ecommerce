@@ -23,5 +23,9 @@
   "bugs": {
     "url": "https://github.com/rajkumar0rk/shop-ecommerce/issues"
   },
-  "homepage": "https://github.com/rajkumar0rk/shop-ecommerce#readme"
+  "homepage": "https://github.com/rajkumar0rk/shop-ecommerce#readme",
+  "devDependencies": {
+    "husky": "^9.1.6",
+    "lint-staged": "^15.2.10"
+  }
 }
