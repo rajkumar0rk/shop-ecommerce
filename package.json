@@ -4,13 +4,13 @@
   "description": "Welcome to the Ecommerce Platform Project built using the MERN (MongoDB, Express.js, React, Node.js) Stack.",
   "private": true,
   "workspaces": [
-    "client",
-    "server"
+    "frontend",
+    "backend"
   ],
   "scripts": {
-    "pre-commit":"lint-staged",
+    "pre-commit": "lint-staged",
     "test": "echo \"Error: no test specified\" && exit 1",
-    "prepare": "husky"
+    "prepare": "husky install"
   },
   "repository": {
     "type": "git",
