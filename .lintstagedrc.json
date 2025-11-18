@@ -1,0 +1,6 @@
+{
+  "server/**/*.{js,ts,tsx}": ["prettier --write", "eslint --fix"],
+  "server/**/*.{html,css,ejs,json}": ["prettier --write"],
+  "client/**/*.{js,ts,tsx}": ["prettier --write", "eslint --fix"],
+  "client/**/*.{html,css,ejs,json}": ["prettier --write"]
+}

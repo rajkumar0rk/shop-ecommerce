@@ -1,12 +1,8 @@
-// @ts-check
-
 import eslint from "@eslint/js";
 import tseslint from "typescript-eslint";
 import perfectionist from "eslint-plugin-perfectionist";
-import { defineConfig, globalIgnores } from "eslint/config";
 
-export default defineConfig([
-  globalIgnores(["dist"]),
+export default tseslint.config(
   {
     ignores: ["**/*.js"],
   },
@@ -22,4 +18,4 @@ export default defineConfig([
     },
   },
   perfectionist.configs["recommended-natural"],
-]);
+);

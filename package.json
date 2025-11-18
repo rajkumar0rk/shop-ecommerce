@@ -1,0 +1,27 @@
+{
+  "name": "shop-ecommerce",
+  "version": "1.0.0",
+  "description": "Welcome to the Ecommerce Platform Project built using the MERN (MongoDB, Express.js, React, Node.js) Stack.",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "pre-commit":"lint-staged",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "prepare": "husky"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rajkumar0rk/shop-ecommerce.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/rajkumar0rk/shop-ecommerce/issues"
+  },
+  "homepage": "https://github.com/rajkumar0rk/shop-ecommerce#readme"
+}
