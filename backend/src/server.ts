@@ -1,13 +1,6 @@
-import express from "express";
+import app from "./app.ts";
 
-const app = express();
 const port = process.env.PORT ?? "9001";
-
-console.log("process.env.PORT", process.env.PORT);
-app.get("/", (req, res) => {
-  res.send("Hello World");
-  console.log("Response sent");
-});
 
 app.listen(port, () => {
   console.log(`Server listen on Prot : ${port}`);
