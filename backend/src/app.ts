@@ -1,14 +1,13 @@
 import cors from "cors";
 import express, { Application } from "express";
 
-import productRouter from "./controllers/product.ts";
+import productRouter from "./controllers/product.controller.ts";
+import ErrorHandler from "./middlewares/error.ts";
 
 const app: Application = express();
 
 app.use(express.json());
 
-// Eslint ignore
- 
 app.use(cors({ origin: process.env.FRONTEND_URL ?? "http://localhost:3000" }));
 
 app.get("/", (req, res) => {
@@ -16,5 +15,7 @@ app.get("/", (req, res) => {
 });
 
 app.use("/api/v1/product", productRouter);
+
+app.use(ErrorHandler);
 
 export default app;
